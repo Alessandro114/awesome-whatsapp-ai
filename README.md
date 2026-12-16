@@ -41,6 +41,7 @@ WhatsApp has over 2 billion users worldwide. This list focuses on open-source pr
 
 ## AI-Powered Bots
 
+- [whatsapp-chatbot](https://github.com/bibinprathap/whatsapp-chatbot) - Node.js WhatsApp ordering bot using Baileys, SQLite, and optional OpenAI-based order extraction.
 - [whatsapp-chatgpt](https://github.com/askrella/whatsapp-chatgpt) - ChatGPT + DALL-E + WhatsApp = AI assistant. Supports voice messages, image generation, and conversational context via OpenAI APIs.
 - [whatsapp-ai-bot](https://github.com/Zain-ul-din/whatsapp-ai-bot) - WhatsApp AI bot using multiple AI models including DeepSeek, GPT-4, DALL-E, Gemini, and StabilityAI for text, image, and multimodal responses.
 - [Whatsapp-Langgraph-Agent-Integration](https://github.com/lucasboscatti/Whatsapp-Langgraph-Agent-Integration) - WhatsApp AI agent powered by LangGraph, FastAPI, and Groq. Acts as an empathetic therapist handling text and voice messages with PostgreSQL-backed memory and multi-language support.
