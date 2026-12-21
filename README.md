@@ -69,6 +69,7 @@ WhatsApp has over 2 billion users worldwide. This list focuses on open-source pr
 - [Dify](https://github.com/langgenius/dify) - Agentic workflow and RAG pipeline platform with rich AI model and tool support. Can be integrated with WhatsApp via webhook connectors.
 - [Chatwoot](https://github.com/chatwoot/chatwoot) - Open-source live-chat, email support, and omni-channel desk with native WhatsApp Business API integration and AI-assist features.
 - [BotMan](https://github.com/botman/botman) - Framework-agnostic PHP library for building chatbots across multiple messaging platforms including WhatsApp.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
