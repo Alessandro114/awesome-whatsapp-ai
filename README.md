@@ -53,7 +53,8 @@ WhatsApp has over 2 billion users worldwide. This list focuses on open-source pr
 - [whatsapp-ai-filter](https://github.com/avikalpg/whatsapp-ai-filter) - AI-powered filter for WhatsApp that surfaces important messages and suppresses noise. Uses LLMs to rank and summarize conversations.
 - [laravel-whatsapp-ai-agent](https://github.com/jigar-dhulla/laravel-whatsapp-ai-agent) - Laravel package for building WhatsApp AI agents. Provides clean abstractions for intent detection, entity extraction, and multi-turn conversation state.
 - [WhatsAppInfoBot](https://github.com/adiwajshing/WhatsAppInfoBot) - Lightweight framework for building WhatsApp information bots. Focuses on structured command parsing and response generation.
-
+- [WhatsApp Clinic Booking Bot V35](https://github.com/hadjsaidaissa8-ctrl/hadj-studio-automation-kit) - Self-hosted n8n + FastAPI + official Meta WhatsApp Cloud API appointment booking, bilingual EN/FR routing, Google Calendar sync, and 24h no-show reminder engine for medical and dental clinics ([Pro Kit](https://whop.com/hadj-studio/)).
+  
 ---
 
 ## Business API Wrappers
