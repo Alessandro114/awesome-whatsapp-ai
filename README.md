@@ -80,6 +80,7 @@ WhatsApp has over 2 billion users worldwide. This list focuses on open-source pr
 
 ## Customer Support Platforms
 
+- [POP Harness](https://github.com/vallewillian-source/pop-harness) - Self-hosted engine for running AI customer-service agents for multiple companies on WhatsApp, with a knowledge base, scripted flows, and human handoff through a web console.
 - [WhaTicket Community](https://github.com/canove/whaticket-community) - Simple ticket system based on WhatsApp messages supporting multi-agent queues, canned responses, and multi-user access on a single WhatsApp account.
 
 ---
